@@ -8,4 +8,8 @@ To use, insert a Moodle "Label" after the lesson(s) in your module/unit and inse
 
 This assumes you have two lessons in the module whos IDs are nnn & nnn
 
+The Label should be amended to remove the activity completion box and ability to mark as complete by the student. Also helpful to add 'Restrict Access' rules to only allow the link to be usable as appropriate.
+
 The shortcut is replaced with an HTML DIV containing an unordered list with each of the activity titles as HREFs to the activities.
+
+NB: The above string can also be placed in the lesson description itself. The code and results will be removed from the screen when viewing the lesson itself.
